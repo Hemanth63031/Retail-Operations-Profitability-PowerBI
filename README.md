@@ -25,7 +25,7 @@ Retail stakeholders often struggle with fragmented reporting across finance, sal
 ### 3. Inventory & Operations
 * **KPIs Tracked:** Return Rate (`7.55%`), Avg Shipping Delay (`4.04 Days`), Inventory Turnover Ratio (`3.23`), Stockout Risk Count (`16 SKUs`)
 * **Visuals:** Inventory Turnover Ratio by Category (`Furniture` highest at `4.60`) and an actionable **High Risk (Reorder)** exception table flagging SKUs where `StockOnHand <= ReorderLevel` along with exact unit shortfalls.
-![Inventory & Operations](inventory%20operations.png)
+![Inventory & Operations](inventory_operations.png)
 
 ---
 
