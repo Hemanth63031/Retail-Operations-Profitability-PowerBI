@@ -54,7 +54,7 @@ COUNTROWS(
     )
 )
 
-## Tools & Skills Demonstrated
+Tools & Skills Demonstrated
 Power BI Desktop — Star Schema data modeling, Page Navigation, and interactive slicers
 
 DAX — Time intelligence (YoY Growth), iterators (SUMX), filtering (FILTER, COUNTROWS), and safe division (DIVIDE)
