@@ -53,3 +53,10 @@ COUNTROWS(
         'Products_Data'[StockOnHand] <= 'Products_Data'[ReorderLevel]
     )
 )
+
+## Tools & Skills Demonstrated
+Power BI Desktop — Star Schema data modeling, Page Navigation, and interactive slicers
+
+DAX — Time intelligence (YoY Growth), iterators (SUMX), filtering (FILTER, COUNTROWS), and safe division (DIVIDE)
+
+Power Query — Data type standardization and schema preparation
